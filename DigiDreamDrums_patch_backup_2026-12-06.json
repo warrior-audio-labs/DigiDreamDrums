@@ -1,0 +1,308 @@
+{
+  "backupCreated": "2026-12-06T03:04:23.313030",
+  "source": "Rack2 autosave patch.json",
+  "module": {
+    "id": 6111265562888353,
+    "plugin": "DigiDreamDrums",
+    "model": "DigiDreamDrums",
+    "version": "2.0.0",
+    "params": [
+      {
+        "value": 4.0,
+        "id": 0
+      },
+      {
+        "value": 2.0,
+        "id": 1
+      },
+      {
+        "value": 0.800000011920929,
+        "id": 2
+      },
+      {
+        "value": 0.0,
+        "id": 3
+      },
+      {
+        "value": 0.0,
+        "id": 4
+      },
+      {
+        "value": 0.0,
+        "id": 5
+      },
+      {
+        "value": 0.0,
+        "id": 6
+      },
+      {
+        "value": 0.0,
+        "id": 7
+      },
+      {
+        "value": 3.0,
+        "id": 8
+      },
+      {
+        "value": -10.0,
+        "id": 9
+      },
+      {
+        "value": 1.0,
+        "id": 10
+      },
+      {
+        "value": 1.0,
+        "id": 11
+      },
+      {
+        "value": 10.0,
+        "id": 12
+      },
+      {
+        "value": 4.0,
+        "id": 13
+      },
+      {
+        "value": 0.0,
+        "id": 14
+      },
+      {
+        "value": 0.0,
+        "id": 15
+      },
+      {
+        "value": 0.004999999888241291,
+        "id": 16
+      },
+      {
+        "value": 1.0,
+        "id": 17
+      },
+      {
+        "value": 0.3217999041080475,
+        "id": 18
+      },
+      {
+        "value": 1.0,
+        "id": 19
+      },
+      {
+        "value": 11.999996185302734,
+        "id": 20
+      },
+      {
+        "value": 0.11999998241662979,
+        "id": 21
+      },
+      {
+        "value": 0.13999998569488525,
+        "id": 22
+      },
+      {
+        "value": 1.0,
+        "id": 23
+      },
+      {
+        "value": 1.0,
+        "id": 24
+      }
+    ],
+    "data": {
+      "parts": [
+        {
+          "level": 0.800000011920929,
+          "pan": 0.0,
+          "resonatorSend": 0.0,
+          "bitReduction": 0.0,
+          "waveFold": 0.0,
+          "drive": 0.10000000149011612,
+          "layers": [
+            {
+              "source": 0,
+              "pitch": -24.959999084472656,
+              "level": 1.0,
+              "modSource": 1,
+              "modAmount": 24.0,
+              "modRate": 11.492997169494629,
+              "envType": 1,
+              "attack": 0.0010000000474974513,
+              "release": 0.3499999940395355
+            },
+            {
+              "source": 0,
+              "pitch": -24.959999084472656,
+              "level": 0.15000000596046448,
+              "modSource": 1,
+              "modAmount": 24.0,
+              "modRate": 11.492997169494629,
+              "envType": 1,
+              "attack": 0.0010000000474974513,
+              "release": 0.05000000074505806
+            }
+          ]
+        },
+        {
+          "level": 0.800000011920929,
+          "pan": 0.0,
+          "resonatorSend": 0.0,
+          "bitReduction": 0.05000000074505806,
+          "waveFold": 0.0,
+          "drive": 0.0,
+          "layers": [
+            {
+              "source": 2,
+              "pitch": -5.0,
+              "level": 1.0,
+              "modSource": 1,
+              "modAmount": 12.0,
+              "modRate": 4.0,
+              "envType": 1,
+              "attack": 0.0010000000474974513,
+              "release": 0.18000000715255737
+            },
+            {
+              "source": 2,
+              "pitch": 0.0,
+              "level": 0.6000000238418579,
+              "modSource": 1,
+              "modAmount": 0.0,
+              "modRate": 4.0,
+              "envType": 1,
+              "attack": 0.0010000000474974513,
+              "release": 0.2199999988079071
+            }
+          ]
+        },
+        {
+          "level": 0.800000011920929,
+          "pan": 0.0,
+          "resonatorSend": 0.0,
+          "bitReduction": 0.0,
+          "waveFold": 0.0,
+          "drive": 0.0,
+          "layers": [
+            {
+              "source": 0,
+              "pitch": 11.519999504089355,
+              "level": 1.0,
+              "modSource": 3,
+              "modAmount": 13.4399995803833,
+              "modRate": 7.585000991821289,
+              "envType": 1,
+              "attack": 0.0010000000474974513,
+              "release": 0.18000000715255737
+            },
+            {
+              "source": 0,
+              "pitch": 11.519999504089355,
+              "level": 0.30000001192092896,
+              "modSource": 3,
+              "modAmount": 13.4399995803833,
+              "modRate": 7.585000991821289,
+              "envType": 1,
+              "attack": 0.0010000000474974513,
+              "release": 0.07999999821186066
+            }
+          ]
+        },
+        {
+          "level": 0.800000011920929,
+          "pan": 0.0,
+          "resonatorSend": 0.0,
+          "bitReduction": 0.0,
+          "waveFold": 0.0,
+          "drive": 0.0,
+          "layers": [
+            {
+              "source": 3,
+              "pitch": -10.0,
+              "level": 1.0,
+              "modSource": 1,
+              "modAmount": 10.0,
+              "modRate": 4.0,
+              "envType": 0,
+              "attack": 0.0010000000474974513,
+              "release": 0.2800000011920929
+            },
+            {
+              "source": 3,
+              "pitch": -10.0,
+              "level": 0.20000000298023224,
+              "modSource": 0,
+              "modAmount": 0.0,
+              "modRate": 4.0,
+              "envType": 0,
+              "attack": 0.0010000000474974513,
+              "release": 0.11999999731779099
+            }
+          ]
+        },
+        {
+          "level": 0.800000011920929,
+          "pan": 0.0,
+          "resonatorSend": 0.0,
+          "bitReduction": 0.15000000596046448,
+          "waveFold": 0.0,
+          "drive": 0.10000000149011612,
+          "layers": [
+            {
+              "source": 2,
+              "pitch": 12.0,
+              "level": 1.0,
+              "modSource": 0,
+              "modAmount": 0.0,
+              "modRate": 4.0,
+              "envType": 1,
+              "attack": 0.0010000000474974513,
+              "release": 0.05999999865889549
+            },
+            {
+              "source": 4,
+              "pitch": 19.0,
+              "level": 0.5,
+              "modSource": 0,
+              "modAmount": 0.0,
+              "modRate": 4.0,
+              "envType": 0,
+              "attack": 0.0010000000474974513,
+              "release": 0.07999999821186066
+            }
+          ]
+        },
+        {
+          "level": 0.800000011920929,
+          "pan": 0.0,
+          "resonatorSend": 0.5,
+          "bitReduction": 0.0,
+          "waveFold": 0.15000000596046448,
+          "drive": 0.0,
+          "layers": [
+            {
+              "source": 1,
+              "pitch": 7.0,
+              "level": 1.0,
+              "modSource": 0,
+              "modAmount": 0.0,
+              "modRate": 4.0,
+              "envType": 0,
+              "attack": 0.0010000000474974513,
+              "release": 0.25
+            },
+            {
+              "source": 0,
+              "pitch": 19.0,
+              "level": 0.5,
+              "modSource": 0,
+              "modAmount": 0.0,
+              "modRate": 4.0,
+              "envType": 0,
+              "attack": 0.0010000000474974513,
+              "release": 0.3499999940395355
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

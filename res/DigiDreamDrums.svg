@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="660" viewBox="0 0 240 660">
+  <rect width="240" height="380" fill="#1e1e22"/>
+  <rect x="1" y="1" width="238" height="378" fill="none" stroke="#666" stroke-width="1"/>
+  <text x="105" y="24" font-family="Arial, sans-serif" font-size="12" fill="#f2f2f2" text-anchor="middle">Digi Dream Drums</text>
+  <text x="18" y="37" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Part</text>
+  <text x="58" y="37" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Layer</text>
+  <text x="18" y="97" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Level</text>
+  <text x="58" y="97" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Pan</text>
+  <text x="98" y="97" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Res send</text>
+  <text x="18" y="127" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Bit red.</text>
+  <text x="58" y="127" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Wave fold</text>
+  <text x="98" y="127" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Drive</text>
+<text x="138" y="127" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Mute</text>
+<text x="178" y="127" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Solo</text>
+  <text x="18" y="187" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Source</text>
+  <text x="58" y="187" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Pitch</text>
+  <text x="98" y="187" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Level</text>
+  <text x="18" y="217" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Mod src</text>
+  <text x="58" y="217" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Mod amt</text>
+  <text x="98" y="217" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Mod rate</text>
+  <text x="18" y="217" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Env type</text>
+  <text x="58" y="217" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Attack</text>
+  <text x="98" y="217" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Release</text>
+  <text x="18" y="247" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Mode</text>
+  <text x="58" y="247" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Decay</text>
+  <text x="98" y="247" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Body</text>
+  <text x="138" y="247" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Tune</text>
+  <text x="165" y="439" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">CV mod</text>
+  <text x="97" y="284" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Trig V/Oct Out</text>
+  <text x="58" y="559" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Saturation</text>
+  <text x="98" y="559" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Compressor</text>
+  <text x="18" y="589" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Mix level</text>
+  <text x="58" y="589" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Out mode</text>
+  <text x="103" y="589" font-family="Arial, sans-serif" font-size="7" fill="#ccc" text-anchor="middle">Mix L/R</text>
+  <text x="204" y="299" font-family="Arial, sans-serif" font-size="6" fill="#bbb" text-anchor="middle">1</text>
+  <text x="204" y="325" font-family="Arial, sans-serif" font-size="6" fill="#bbb" text-anchor="middle">2</text>
+  <text x="204" y="351" font-family="Arial, sans-serif" font-size="6" fill="#bbb" text-anchor="middle">3</text>
+  <text x="204" y="377" font-family="Arial, sans-serif" font-size="6" fill="#bbb" text-anchor="middle">4</text>
+  <text x="204" y="403" font-family="Arial, sans-serif" font-size="6" fill="#bbb" text-anchor="middle">5</text>
+  <text x="204" y="429" font-family="Arial, sans-serif" font-size="6" fill="#bbb" text-anchor="middle">6</text>
+<text x="150" y="590" font-family="Arial, sans-serif" font-size="6" fill="#ccc" text-anchor="middle">Poly out</text>
+</svg>
