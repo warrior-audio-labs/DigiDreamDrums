@@ -1,10 +1,6 @@
 # Digi Dream Drums
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what this module is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
-
-_Placeholder — module description to be supplied by the owner._
+This is DigiDream Drums, a plugin for VCV rack. It is a digital drum machine. For a long time I wanted to have access to the kinds of sounds that digital drum modules and digital drum synthesis produced. With the advent of rack access and VCV rack becoming accessible to blind users, I thought I would have a go at making one of the digital drum machines I've always wanted. This is the result of that. It is fully compatible with the Rack Access accessibility solution and should be fully usable by blind users using screen readers. It was vibe coded with AI, open code specifically. I am not a software developer and I do not claim to be. If you are a user then feel free to enjoy this plugin. And if you are a developer and feel that you can meaningfully improve this plugin in any way, then feel free to submit your contributions for review.
 
 An accessible digital percussion synthesizer for VCV Rack, inspired by
 Volca Drum-style sound generation and built RackAccess-first around a
